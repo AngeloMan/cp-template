@@ -148,6 +148,10 @@ void dfscyclebridge(int i, int p, int & ct, vi & c, vi & t, vi & l, vvi & gf){
 // ll mx = 1e5, md = 998244353;
 // vl f(mx + 1, 1), invf(mx + 1, 1);
 
+// ll comb(ll a, ll b){
+//     return (f[a] * ((invf[a - b] * invf[b])%md))%md;
+// }
+
 void buildfac(ll & mx, ll & md, vl & f, vl & invf){
     for (int i = 2; i <= mx; i++) f[i] = (f[i - 1] * i)%md;
     invf[mx] = inv(f[mx], md);
